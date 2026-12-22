@@ -1,0 +1,17 @@
+{
+ "name": "semi_ups",
+ "group": "SEMISL_A",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not above the supervised-only reference",
+ "metric": "test top-1 (36 classes)",
+ "value": 0.8725,
+ "chance": 0.8739,
+ "first10_loss": 1.00765,
+ "last10_loss": 0.18751,
+ "gpu_h": 0.039,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-21 17:00",
+ "notes": "UPS (Rizve et al. 2021): MC-dropout (10 passes) uncertainty-aware selection of positive (p > 0.7, std < 0.05) and negative (p < 0.05, std < 0.005) pseudo-labels, negative-learning loss; 3 rounds, model re-initialised each round as in the paper; last round 13813 positive pseudo-labels of 24045; 3999 steps; seed 777"
+}
